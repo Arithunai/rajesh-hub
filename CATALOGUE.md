@@ -18,6 +18,7 @@ Readiness: **Ready** copy as-is · **Adapt** pull app-specific names into config
 | HUB-UI-08 | Photo kit | Full-screen viewer, before/after compare, photo strip, gallery and thumbnail cache. | App | Ready | offline-store (photo storage; viewer UI not yet) | `Microgreentracker · components/photos + storage/photos` |
 | HUB-UI-09 | Swipe pages & bottom sheets | Swipeable page container and action sheets tuned for one-hand phone use. | App | Adapt |  | `Microgreentracker · SwipePage, HarvestSheet, QuickActionModal` |
 | HUB-UI-10 | Mobile hardening CSS | Safe-area padding, no input zoom, iOS date-input width fix, hidden scrollbars, no tap highlight. | App | Ready | tokens/mobile.css | `Microgreentracker · src/index.css` |
+| HUB-UI-13 | Windows 11 (Fluent) theme | Mica-grey window, near-white cards, Windows blue accent, Segoe UI Variable, 8px corners, light + dark; overrides app.css variables. | App (desktop) | Ready | tokens/windows.css | `SalaryCalc` |
 | HUB-UI-11 | Android back-button dialog stack | Back gesture closes the top full-screen dialog instead of leaving the page. | App | Ready | ui | `Shop-Manager · lib/dialog-stack` |
 | HUB-UI-12 | Rack / shelf layout visualiser | Draws racks, shelves and slots with occupancy; usable for any physical inventory grid. | App | Adapt |  | `Microgreentracker · components/farm, utils/farmLayout` |
 
