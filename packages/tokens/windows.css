@@ -1,0 +1,83 @@
+/* Windows 11 (Fluent) look for desktop apps that will ship as a Windows .exe.
+   Import after app.css — it only overrides the app.css variables, so every hub component follows:
+     @import "@rajesh-hub/tokens/app.css"; @import "@rajesh-hub/tokens/windows.css";
+   Colours are the Windows 11 defaults: Mica-grey window, near-white cards, Windows blue accent. */
+
+:root {
+  --radius: 0.5rem; /* 8px: Windows 11 control/card corner */
+  --font-sans: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --win-accent: #005fb8;
+
+  --background: #f3f3f3;
+  --foreground: #1a1a1a;
+  --card: #fbfbfb;
+  --card-foreground: #1a1a1a;
+  --popover: #f9f9f9;
+  --popover-foreground: #1a1a1a;
+  --primary: var(--win-accent);
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1a1a1a;
+  --muted: #ededed;
+  --muted-foreground: #5f5f5f;
+  --accent: rgb(0 0 0 / 0.04);
+  --accent-foreground: #1a1a1a;
+  --border: rgb(0 0 0 / 0.08);
+  --input: rgb(0 0 0 / 0.14);
+  --ring: var(--win-accent);
+  /* Chart series, validated for colour-blind separation on the card surface (light #fbfbfb / dark #2b2b2b). */
+  --chart-1: #2a78d6;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
+
+  --sidebar: transparent;
+  --sidebar-foreground: #1a1a1a;
+  --sidebar-primary: var(--win-accent);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(0 0 0 / 0.05);
+  --sidebar-accent-foreground: #1a1a1a;
+  --sidebar-border: rgb(0 0 0 / 0.06);
+  --sidebar-ring: var(--win-accent);
+}
+
+.dark {
+  --win-accent: #60cdff;
+
+  --background: #202020;
+  --foreground: #ffffff;
+  --card: #2b2b2b;
+  --card-foreground: #ffffff;
+  --popover: #2c2c2c;
+  --popover-foreground: #ffffff;
+  --primary: var(--win-accent);
+  --primary-foreground: #000000;
+  --secondary: #2d2d2d;
+  --secondary-foreground: #ffffff;
+  --muted: #323232;
+  --muted-foreground: #c5c5c5;
+  --accent: rgb(255 255 255 / 0.06);
+  --accent-foreground: #ffffff;
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.14);
+  --ring: var(--win-accent);
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+
+  --sidebar: transparent;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: var(--win-accent);
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: rgb(255 255 255 / 0.06);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgb(255 255 255 / 0.06);
+  --sidebar-ring: var(--win-accent);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --color-win-accent: var(--win-accent);
+}
+
+html { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+body { font-size: 14px; }
