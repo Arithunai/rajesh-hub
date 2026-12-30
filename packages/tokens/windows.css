@@ -25,6 +25,10 @@
   --border: rgb(0 0 0 / 0.08);
   --input: rgb(0 0 0 / 0.14);
   --ring: var(--win-accent);
+  /* Chart series, validated for colour-blind separation on the card surface (light #fbfbfb / dark #2b2b2b). */
+  --chart-1: #2a78d6;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
 
   --sidebar: transparent;
   --sidebar-foreground: #1a1a1a;
@@ -56,6 +60,9 @@
   --border: rgb(255 255 255 / 0.08);
   --input: rgb(255 255 255 / 0.14);
   --ring: var(--win-accent);
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
 
   --sidebar: transparent;
   --sidebar-foreground: #ffffff;
